@@ -12,6 +12,9 @@ the gift). It doesn't shorten or change any code that has already been issued. I
 change and no change to `purchase-terms.html` / `refund.html`. Commercial activation stays off and V1 is untouched. The
 wording in §5 is a proposal for the CEO and counsel.
 
+**Status update (2 Jan 2027, final decisions):** the §5.1 / §5.2 wording is now in `purchase-terms.html` §8 / §9 as a
+visibly marked DRAFT FOR COUNSEL; gift expiry remains undecided (G-1, counsel G-5). The five-year sentence is removed from the page.
+
 Rev. 1 (commit 1ec3485) listed the facts and open questions. Rev. 2 adds the verified federal text (eCFR), nine more
 state statutes, the analysis, the recommendation for each gift type with draft wording, and the blocker classification.
 Rev. 1's question IDs (P1–P6, C1–C4, D1–D5) are answered in §5.
